@@ -1,3 +1,3 @@
-// 只填写 Supabase Project URL 和 anon/public key；绝对不要填写 service_role/secret key。
-export const SUPABASE_URL = "填写 Supabase Project URL";
-export const SUPABASE_ANON_KEY = "填写 anon public key";
+// Supabase Project URL and Publishable key
+export const SUPABASE_URL = "https://gxpipzztheoryiartyuut.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_y58I_WgpLeI-X1SLF6wdlQ_c9bKB27e";
